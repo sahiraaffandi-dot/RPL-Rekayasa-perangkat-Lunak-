@@ -3,7 +3,7 @@ Sistem informasi pemesanan dan pre-order frozen food Berbasis web pada hiraKitch
 
 ## Sistem Informasi Pemesanan dan Pre-Order Frozen Food Berbasis Web (HiraKitchen)
 
-Aplikasi web (PHP + MySQL) untuk melihat katalog produk, mengelola keranjang belanja, mengisi form data pelanggan, dan melakukan pemesanan/pre-order frozen food serta menu siap santap HiraKitchen dengan konfirmasi ke WhatsApp admin (`085710674529`).
+Aplikasi web (PHP + MySQL) untuk melihat katalog produk, mengelola keranjang belanja, mengisi form data pelanggan, dan melakukan pemesanan/pre-order frozen food serta menu siap santap HiraKitchen dengan konfirmasi ke admin.
 
 ### Cara pasang (XAMPP, Windows)
 
