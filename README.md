@@ -23,7 +23,7 @@ Aplikasi web (PHP + MySQL) untuk melihat katalog produk, mengelola keranjang bel
 
 ### Alur pemakaian (Customer)
 
-1. Buka halaman **Beranda** atau **Katalog Produk** untuk melihat daftar menu HiraKitchen (seperti Wonton Ayam Chili Oil, Cireng Ayam Suwir Chili Oil, Rice Bowl Ayam Katsu/Spicy BBQ, serta Mango Sago 250 ml).
+1. Buka halaman **Beranda** atau **Katalog Produk** untuk melihat daftar menu HiraKitchen (seperti Wonton Ayam Chili Oil,Risol mayo Dll).
 
 
 2. Cek detail produk (foto, nama, deskripsi, harga, dan status ketersediaan), lalu pilih produk yang ingin dipesan.
